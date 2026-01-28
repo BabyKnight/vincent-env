@@ -18,6 +18,8 @@
 %:
 	dh $@
 
+override_dh_install:
+	install  -Dm644 src/.vimrc debian/vincent-env/usr/share/vincent-env/.vimrc
 
 # dh_make generated override targets.
 # This is an example for Cmake (see <https://bugs.debian.org/641051>).

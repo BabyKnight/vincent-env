@@ -1,0 +1,24 @@
+#!/bin/sh
+# postinst script for vincent-env.
+#
+# See: dh_installdeb(1).
+
+set -e
+
+if [ -n "$SUDO_USER" ]; then
+	USERNAME="$SUDO_USER"
+else
+    USERNAME=$(whoami)
+fi
+
+USER_HOME=$(eval echo "~$USERNAME")
+
+VIMRC_SRC="/usr/share/vincent-env/.vimrc"
+VIMRC_DEST="$USER_HOME/.vimrc"
+
+if [ ! -f "$VIMRC_DEST" ]; then
+	cp "$VIMRC_SRC" "$VIMRC_DEST"
+	chown "$USERNAME:$USERNAME" "$VIMRC_DEST"
+fi
+
+exit 0

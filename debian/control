@@ -16,5 +16,12 @@ Multi-Arch: foreign
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
+ vim,
+ openssh-server,
+ net-tools,
+ plocate,
+ ack,
+ git,
+ tree
 Description: Vincent's personal env setup package
  This package is to provides a quick setup for persion Linux environment.
