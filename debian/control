@@ -1,0 +1,20 @@
+Source: vincent-env
+Section: utils
+Priority: optional
+Maintainer: Vincent Hu<vincent.guohua.hu@gmail.com>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.6.2
+Homepage: https://github.com/BabyKnight/vincent-env#
+#Vcs-Browser: https://salsa.debian.org/debian/vincent-env
+#Vcs-Git: https://salsa.debian.org/debian/vincent-env.git
+
+Package: vincent-env
+Architecture: amd64
+Multi-Arch: foreign
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+Description: Vincent's personal env setup package
+ This package is to provides a quick setup for persion Linux environment.
