@@ -5,6 +5,8 @@ Maintainer: Vincent Hu<vincent.guohua.hu@gmail.com>
 Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
+ dh-make,
+ devscripts
 Standards-Version: 4.6.2
 Homepage: https://github.com/BabyKnight/vincent-env#
 #Vcs-Browser: https://salsa.debian.org/debian/vincent-env
