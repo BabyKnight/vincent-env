@@ -10,13 +10,20 @@ set hlsearch
 " when searching, jump to the match result when typing each character
 set incsearch
 
+
+" highlight syntax
+syntax on
+
 " set tab to 4 Space 
-set ts=4
 set tabstop=4
-"set expandtab
+
+" press >> will increase indent, << wil decrease indent, == will cancel all indent
+set shiftwidth=4
+set softtabstop=4
 
 " convert tab to Space
-""""""set expandtab
+set expandtab
+
 " when press ENTER, indent for next line will keep the same as previous line
 " set ai!
 set autoindent
@@ -28,15 +35,6 @@ set ls=2
 filetype indent on
 " whenn input an left brackets, auto match right brackets
 set showmatch
-
-" highlight syntax
-syntax on
-
-" when press TAB, vim wil show number of SPACE
-" set tabstop=2
-
-" press >> will increase indent, << wil decrease indent, == will cancel all indent
-set shiftwidth=4
 
 " enable color 256
 set t_Co=256
